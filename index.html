@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BabySync - Simplifica tu llegada como padre</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#003366',
+            secondary: '#66A3D2',
+            accent: '#FBC02D'
+          },
+          fontFamily: {
+            sans: ['Helvetica', 'Arial', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <!-- Hero Section -->
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://img.freepik.com/foto-gratis/hermosa-familia-pasa-tiempo-bano_1157-27876.jpg?w=1380');">
+    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center text-center px-6">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">BabySync: Tu guía inteligente para preparar la llegada del bebé</h1>
+        <p class="text-xl text-gray-200 mb-6">Descubre qué, cuándo y cómo comprar lo indispensable sin estrés ni sobrecostes.</p>
+        <a href="#contacto" class="bg-accent text-primary font-semibold px-6 py-3 rounded shadow hover:bg-yellow-400 transition">Quiero simplificar mi preparación</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="py-16 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-primary mb-10 text-center">¿Por qué BabySync?</h2>
+    <div class="grid md:grid-cols-3 gap-10 text-center">
+      <div>
+        <h3 class="text-xl font-semibold text-secondary mb-4">Ahorra tiempo y dinero</h3>
+        <p>Evita compras innecesarias y céntrate en lo esencial gracias a nuestra planificación personalizada.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-secondary mb-4">Pensado para parejas</h3>
+        <p>Sincroniza decisiones con tu pareja y compartid listas, presupuestos y tareas con facilidad.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-secondary mb-4">Basado en experiencias reales</h3>
+        <p>Recomendaciones adaptadas a tu situación, validadas por otros padres primerizos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Imagen secundaria -->
+  <section class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+      <img src="https://img.freepik.com/foto-gratis/pareja-tiro-completo-anunciando-embarazo-telefono-inteligente_23-2150296845.jpg?w=1380" alt="Pareja embarazo" class="rounded-xl shadow-lg w-full md:w-1/2">
+      <div class="md:w-1/2">
+        <h2 class="text-3xl font-bold text-primary mb-4">Cada familia es única, tu planificación también</h2>
+        <p class="text-lg text-gray-700">Desde la semana 1 hasta el gran día, BabySync te acompaña para que no te falte nada esencial. Gestiona tus compras con tranquilidad, claridad y confianza.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 1: Cómo Funciona -->
+  <section class="py-16 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-primary mb-10 text-center">¿Cómo funciona BabySync?</h2>
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+      <div>
+        <h3 class="text-xl font-semibold mb-2">1. Cuéntanos sobre ti</h3>
+        <p>Rellena un breve formulario con datos como tu fecha prevista, tipo de parto, ubicación, etc.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-2">2. Recibe tu plan personalizado</h3>
+        <p>Te generamos una guía adaptada a tus circunstancias con alertas y listas sincronizadas.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-2">3. Comparte y coordina</h3>
+        <p>Conecta con tu pareja y gestiona la llegada del bebé de forma coordinada y sin estrés.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 2: Testimonios o Comunidad -->
+  <section class="bg-secondary py-16 text-white px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Lo que dicen otros padres</h2>
+      <blockquote class="italic">“Gracias a BabySync, supimos exactamente qué necesitábamos y cuándo. Nos ahorró mucho dinero y discusiones.”</blockquote>
+      <p class="mt-4 font-semibold">— Marta y Andrés, padres primerizos en Madrid</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-primary mb-6 text-center">¿Quieres probar BabySync?</h2>
+    <p class="text-center mb-8 text-gray-700">Déjanos tus datos y te enviaremos una demo personalizada.</p>
+    <form action="https://formsubmit.co/babysync@gmail.com" method="POST" class="space-y-6">
+      <div>
+        <label for="nombre" class="block font-semibold mb-1">Nombre</label>
+        <input type="text" name="nombre" id="nombre" required class="w-full border border-gray-300 p-3 rounded">
+      </div>
+      <div>
+        <label for="email" class="block font-semibold mb-1">Email</label>
+        <input type="email" name="email" id="email" required class="w-full border border-gray-300 p-3 rounded">
+      </div>
+      <div>
+        <label for="mensaje" class="block font-semibold mb-1">Mensaje</label>
+        <textarea name="mensaje" id="mensaje" rows="4" class="w-full border border-gray-300 p-3 rounded"></textarea>
+      </div>
+      <button type="submit" class="bg-primary text-white font-semibold px-6 py-3 rounded hover:bg-blue-800 transition">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="bg-primary text-white text-center py-6 mt-10">
+    <p>&copy; 2025 BabySync. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
